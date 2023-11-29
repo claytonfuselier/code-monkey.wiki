@@ -3,12 +3,16 @@ The scripts in this project are designed to facilitate bulk updates in an Azure 
 
 To run the scripts, you need a local copy of the ADO repository. It is recommended to use git for this purpose, as it allows you to easily commit and publish your changes.
 
+<hr>
+
 ### Setup
 Follow these simplified steps to set up the necessary environment:
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/download) ("VS Code"), a free code editor.
 1. Install the [PowerShell Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) for VS Code.
 1. Install [Git for Windows](https://gitforwindows.org/) version 2.21.0 or later.
+
+<hr>
 
 ### Clone Azure DevOps Repository
 Perform the following steps to clone the Azure DevOps repository:
@@ -27,6 +31,8 @@ Perform the following steps to clone the Azure DevOps repository:
 1. In the bottom left corner of VS Code, ensure that you are using the newly created branch.
    - If not, click the currently selected branch and then select your new branch.
 
+<hr>
+
 ### Using Scripts to Make Edits
 Follow these steps to use the scripts:
 
@@ -38,6 +44,8 @@ Follow these steps to use the scripts:
 1. Run the script by click the Run icon (the triangle pointing to the right) in the top-right corner.
    - A terminal window will automatically open and show you the progress of the script, as well as any errors.
    - If you need to abort a running script, click red square at the top of the screen (only visible after clicking Run). Or click anywhere inside the terminal window and press **Ctrl** + **C**.
+
+<hr>
 
 ### Review and Commit Changes
 After using the scripts to make edits, review and commit your changes by following these steps:
@@ -53,3 +61,11 @@ After using the scripts to make edits, review and commit your changes by followi
 1. At the bottom left, next to the branch name, you should see a sync icon with a "1" and an up arrow. This indicates that you have a local commit that needs to be synchronized with the origin (DevOps). Click the sync icon.
    - If you see anything greater than 0 next to the down arrow, that means there were changes on the "origin" (i.e., DevOps) that you will also be sync'ed to your local copy.
 1. Your changes are now synced to your branch in Azure DevOps. Follow your team's regular process to create a PR (Pull Request) for merging your branch into the default branch.
+
+<br>
+
+**Note:**<br>
+If this is your first time committing with git, you may get an error and need to do the following:
+1. In the top menu bar, click **Terminal** and then **New terminal**
+1. Run the following command, substituting your own name: `git config --global user.name "FirstName LastName"`
+1. Run the following command, substituting your own email: `git config --global user.email user@domain.com`
