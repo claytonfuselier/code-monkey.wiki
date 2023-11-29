@@ -5,7 +5,7 @@ To run the scripts, you need a local copy of the ADO repository. It is recommend
 
 <hr>
 
-### Setup
+# Setup
 Follow these simplified steps to set up the necessary environment:
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/download) ("VS Code"), a free code editor.
@@ -14,7 +14,7 @@ Follow these simplified steps to set up the necessary environment:
 
 <hr>
 
-### Clone Azure DevOps Repository
+# Clone Azure DevOps Repository
 Perform the following steps to clone the Azure DevOps repository:
 
 1. Open your web browser and navigate to your Azure DevOps instance and the project/wiki you want to edit.
@@ -33,7 +33,7 @@ Perform the following steps to clone the Azure DevOps repository:
 
 <hr>
 
-### Using Scripts to Make Edits
+# Using Scripts to Make Edits
 Follow these steps to use the scripts:
 
 1. In VS Code, go to **File** -> **New Text File**. (Or press **Ctrl** + **N**.)
@@ -47,7 +47,7 @@ Follow these steps to use the scripts:
 
 <hr>
 
-### Review and Commit Changes
+# Review and Commit Changes
 After using the scripts to make edits, review and commit your changes by following these steps:
 
 1. In VS Code, go to **Source Control** in the far-left menu.
